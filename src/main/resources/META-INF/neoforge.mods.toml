@@ -1,0 +1,24 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="MIT"
+
+[[mods]]
+modId="nimmerland_origins"
+version="0.1.0-alpha"
+displayName="Nimmerland Origins"
+authors="Esmae"
+description='''Development foundation for a unified Origins port. Gameplay is not yet implemented.'''
+
+[[dependencies.nimmerland_origins]]
+modId="neoforge"
+type="required"
+versionRange="[21.1.265,21.2)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.nimmerland_origins]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1]"
+ordering="NONE"
+side="BOTH"
