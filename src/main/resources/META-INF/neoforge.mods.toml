@@ -1,18 +1,20 @@
 modLoader="javafml"
 loaderVersion="[4,)"
 license="MIT"
+issueTrackerURL="https://github.com/eslithquinn-ux/NIMM-Origins/issues"
 
 [[mods]]
 modId="nimmerland_origins"
-version="0.1.0-alpha"
+version="${mod_version}"
 displayName="Nimmerland Origins"
 authors="Esmae"
-description='''Development foundation for a unified Origins port. Gameplay is not yet implemented.'''
+credits="Built on NeoOrigins by CyberDay1. Accessibilities items ported from Origins: Accessibilities by LimonBlaze (MIT). Origins by Apace."
+description='''Origins for Nimmerland SMP: NeoOrigins bundled in, plus Nimmerland origins and the Origins: Accessibilities items.'''
 
 [[dependencies.nimmerland_origins]]
 modId="neoforge"
 type="required"
-versionRange="[21.1.265,21.2)"
+versionRange="[${neoforge_version},21.2)"
 ordering="NONE"
 side="BOTH"
 
@@ -21,4 +23,11 @@ modId="minecraft"
 type="required"
 versionRange="[1.21.1]"
 ordering="NONE"
+side="BOTH"
+
+[[dependencies.nimmerland_origins]]
+modId="neoorigins"
+type="required"
+versionRange="[${neoorigins_min_version},3.0.0)"
+ordering="AFTER"
 side="BOTH"

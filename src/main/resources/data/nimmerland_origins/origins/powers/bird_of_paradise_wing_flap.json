@@ -1,0 +1,24 @@
+{
+  "type": "neoorigins:active_ability",
+  "cooldown_icon": "minecraft:feather",
+  "key": "key.jump",
+  "cooldown_ticks": 6,
+  "condition": {
+    "type": "neoorigins:and",
+    "conditions": [
+      { "type": "neoorigins:on_ground", "inverted": true },
+      { "type": "neoorigins:resource", "resource": "nimmerland_origins:bird_of_paradise_wing_feathers", "comparison": ">=", "compare_to": 1 },
+      { "type": "neoorigins:not", "condition": { "type": "neoorigins:or", "conditions": [ { "type": "neoorigins:in_water" }, { "type": "neoorigins:in_rain" } ] } }
+    ]
+  },
+  "entity_action": {
+    "type": "neoorigins:and",
+    "actions": [
+      { "type": "neoorigins:change_resource", "resource": "nimmerland_origins:bird_of_paradise_wing_feathers", "operation": "add", "change": -1 },
+      { "type": "neoorigins:add_velocity", "y": 0.65, "set": false, "space": "world" },
+      { "type": "neoorigins:play_sound", "sound": "minecraft:entity.ender_dragon.flap", "volume": 0.4, "pitch": 1.6 }
+    ]
+  },
+  "name": "power.nimmerland_origins.bird_of_paradise_wing_flap.name",
+  "description": "power.nimmerland_origins.bird_of_paradise_wing_flap.description"
+}

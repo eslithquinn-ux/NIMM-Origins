@@ -1,0 +1,8 @@
+{
+  "type": "neoorigins:modify_damage",
+  "direction": "out",
+  "multiplier": 1.5,
+  "condition": { "type": "neoorigins:fall_flying" },
+  "name": "power.nimmerland_origins.bird_of_paradise_aerial_combatant.name",
+  "description": "power.nimmerland_origins.bird_of_paradise_aerial_combatant.description"
+}

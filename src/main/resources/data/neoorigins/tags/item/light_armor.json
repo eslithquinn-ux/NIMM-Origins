@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "nimmerland_origins:chainmembrane_helmet",
+    "nimmerland_origins:chainmembrane_chestplate",
+    "nimmerland_origins:chainmembrane_leggings",
+    "nimmerland_origins:chainmembrane_boots",
+    "nimmerland_origins:diving_helmet",
+    "nimmerland_origins:landwalking_helmet"
+  ]
+}

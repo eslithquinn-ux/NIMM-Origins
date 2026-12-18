@@ -1,1 +1,30 @@
-{}
+{
+  "item.nimmerland_origins.umbrella": "Umbrella",
+  "item.nimmerland_origins.soaked_umbrella": "Soaked Umbrella",
+  "item.nimmerland_origins.diving_helmet": "Diving Helmet",
+  "item.nimmerland_origins.landwalking_helmet": "Landwalking Helmet",
+  "item.nimmerland_origins.chainmembrane_helmet": "Chainmembrane Helmet",
+  "item.nimmerland_origins.chainmembrane_chestplate": "Chainmembrane Chestplate",
+  "item.nimmerland_origins.chainmembrane_leggings": "Chainmembrane Leggings",
+  "item.nimmerland_origins.chainmembrane_boots": "Chainmembrane Boots",
+  "enchantment.nimmerland_origins.flying_protection": "Flying Protection",
+
+  "origins.nimmerland_origins.bird_of_paradise.name": "Bird of Paradise",
+  "origins.nimmerland_origins.bird_of_paradise.description": "Lord of the skies and ancestor of the Avians. Your wings still remember how to fly, as long as they stay dry.",
+  "power.nimmerland_origins.bird_of_paradise_wing_flap.name": "Winged",
+  "power.nimmerland_origins.bird_of_paradise_wing_flap.description": "Press jump in mid-air to beat your wings and rise. You get three flaps, refilled whenever you land.",
+  "power.nimmerland_origins.bird_of_paradise_glide.name": "Sky Rider",
+  "power.nimmerland_origins.bird_of_paradise_glide.description": "Spread your wings while falling to glide like an elytra, no item needed.",
+  "power.nimmerland_origins.bird_of_paradise_angelic_grace.name": "Angelic Grace",
+  "power.nimmerland_origins.bird_of_paradise_angelic_grace.description": "You never take fall damage and never crash into walls while flying.",
+  "power.nimmerland_origins.bird_of_paradise_aerial_combatant.name": "Aerial Combatant",
+  "power.nimmerland_origins.bird_of_paradise_aerial_combatant.description": "You deal 50% more damage while gliding.",
+  "power.nimmerland_origins.bird_of_paradise_tailwind.name": "Tailwind",
+  "power.nimmerland_origins.bird_of_paradise_tailwind.description": "You walk a little faster than others.",
+  "power.nimmerland_origins.bird_of_paradise_winds_blessing.name": "Wind's Blessing",
+  "power.nimmerland_origins.bird_of_paradise_winds_blessing.description": "Nothing can slow you down: you are immune to Slowness.",
+  "power.nimmerland_origins.bird_of_paradise_wet_wings.name": "Wet Wings",
+  "power.nimmerland_origins.bird_of_paradise_wet_wings.description": "Your feathers soak up water. You can't swim and sink to the bottom instead.",
+  "power.nimmerland_origins.bird_of_paradise_soaked_wings.name": "Soaked Wings",
+  "power.nimmerland_origins.bird_of_paradise_soaked_wings.description": "You can't fly or glide while in water or rain. An umbrella keeps the rain off your wings."
+}

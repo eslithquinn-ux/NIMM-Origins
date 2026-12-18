@@ -1,23 +1,27 @@
 # Third-party notices
 
-This document records reference archives reviewed for the planned port. It is not a complete redistribution notice or a declaration that upstream code has been incorporated.
+Nimmerland Origins' own code and data are MIT-licensed (see [LICENSE](LICENSE)). The components below keep their own licenses and copyright notices. Full license texts are in [licenses/](licenses/) and are packaged into the JAR.
 
-| Reference archive | Declared license | Source |
-| --- | --- | --- |
-| origins-forge-1.20.1-1.10.0.9-all.jar | MIT (mod metadata) | https://github.com/EdwinMindcraft/origins-architectury |
-| origins-classes-forge-1.2.1.jar | MIT (mod metadata) | https://github.com/LimonBlaze/origins-classes-forge |
-| origins-accessbilities-1.16.5-0.9991.jar | MIT (mod metadata) | https://github.com/LimonBlaze/origins-accessibilities |
-| Origins_Expanded_Foods_v3.1.zip | Unverified | Author and source URL pending |
+## Bundled
 
-Origins credits Apace; the Forge port is associated with EdwinMindcraft. Classes and Accessibilities credit LimonBlaze. Classes also explicitly credits Apace and EdwinMindcraft.
+| Component | Used for | License | Source |
+| --- | --- | --- | --- |
+| NeoOrigins by CyberDay1 (includes work by apace100) | Origins engine, origin/class selection, Orb of Origin, original origins and classes (classic mode). Bundled unmodified inside our JAR with NeoForge Jar-in-Jar. | MIT, [licenses/NeoOrigins-LICENSE.txt](licenses/NeoOrigins-LICENSE.txt) | https://github.com/CyberDay1/NeoOrigins |
+| Origins: Accessibilities by LimonBlaze | Umbrella, Diving/Landwalking Helmets, Chainmembrane armor, chainmail recipes, Flying Protection: textures, umbrella model, recipes and gameplay values. Code rewritten for NeoForge 1.21.1. | MIT, [licenses/origins-accessibilities-LICENSE.txt](licenses/origins-accessibilities-LICENSE.txt) | https://github.com/LimonBlaze/origins-accessibilities (branch 1.19.2, commit 24d9e62) |
 
-## Before importing or distributing code
+### Changes to Origins: Accessibilities
 
-- Identify exact upstream revisions and retain complete applicable license texts and copyright notices.
-- Audit bundled Apoli, Calio and other dependencies separately.
-- Verify licenses for textures, sounds, translations and other resources.
-- Identify the Expanded Foods author and verify permission before redistributing its content.
-- Review Create integration and its dependency requirements; the Accessibilities reference archive declares Create mandatory.
-- Document modifications and retain attribution in the source tree and packaged distribution.
+- Ported from Forge 1.19.2 to NeoForge 1.21.1 (data components, armor-material registry, data-driven enchantment).
+- Umbrella and Landwalking Helmet hook into NeoOrigins through its `neoorigins:umbrellas` tag and the air supply instead of Apoli powers.
+- Umbrella: any colour keeps out both rain and sun (the original needed a dark dye for sun). A fully soaked umbrella turns into a Soaked Umbrella that stops working until it dries.
+- Chainmembrane armor toughness is 2 (the original's 4 beat netherite).
+- Dropped: Water Resistance / Sunscreen / Fresh Air effects and potions, the strict-diet option, Create goggles support (planned for later).
 
-The repository license for original contributions does not supersede third-party terms.
+## Reference only (nothing copied)
+
+| Project | Notes |
+| --- | --- |
+| Origins (Forge) 1.20.1 by Apace / EdwinMindcraft | Superseded by NeoOrigins' classic mode. |
+| Origins: Classes by LimonBlaze | Covered by NeoOrigins' classic mode. |
+| Origins Expanded Foods 3.1 | Author and license unverified. Nothing from it may be redistributed until permission is confirmed. |
+| Cisco's Fantasy Medieval RPG origins (e.g. Bird of Paradise) | Gameplay ideas only. NIMM versions are written from scratch with our own JSON, text and art. |

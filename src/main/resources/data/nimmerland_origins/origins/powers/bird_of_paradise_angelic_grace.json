@@ -1,0 +1,7 @@
+{
+  "type": "neoorigins:multiple",
+  "name": "power.nimmerland_origins.bird_of_paradise_angelic_grace.name",
+  "description": "power.nimmerland_origins.bird_of_paradise_angelic_grace.description",
+  "no_fall": { "type": "neoorigins:prevent_action", "action": "fall_damage" },
+  "no_crash": { "type": "neoorigins:modify_damage", "direction": "in", "multiplier": 0.0, "damage_type": "fly_into_wall" }
+}

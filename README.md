@@ -6,28 +6,30 @@ An independent, unified Origins port by **Esmae**, developed for Nimmerland SMP.
 
 ![Minecraft](https://img.shields.io/badge/Minecraft-1.21.1-green) ![NeoForge](https://img.shields.io/badge/NeoForge-21.1.265-orange) ![Java](https://img.shields.io/badge/Java-21-blue) ![Status](https://img.shields.io/badge/Status-Pre--alpha-yellow)
 
-**Development status:** Planning and upstream audit. No playable release is available yet.
+**Development status:** Alpha. Not tested in game yet; do not put it on the live server until it has been.
 
-## Project vision
+## What it is
 
-Preserve the original Origins gameplay experience on modern NeoForge in one installable JAR, rather than replace it with a different race system.
+Nimmerland Origins is one JAR that gives the server the full Origins experience on NeoForge 1.21.1:
 
-- **Origins Core:** original origins, powers, drawbacks, selection interface and commands.
-- **Classes:** independent class selection and profession-related abilities.
-- **Accessibilities:** original tools and mechanics for managing origin limitations.
-- **Expanded Foods:** dietary compatibility with additional food and drink.
-- **Integrated resources:** textures, models, translations, recipes and datapack content bundled with the mod.
+- **Origins core and classes:** provided by [NeoOrigins](https://github.com/CyberDay1/NeoOrigins) (MIT), bundled inside our JAR. Turn on `classic_mode` in `config/neoorigins/content.toml` for exactly the original Origins origins and Origins: Classes classes, or leave it off for NeoOrigins' larger set. Origins can be re-picked with the **Orb of Origin** / **Orb of Class**.
+- **Accessibilities:** Umbrella, Diving and Landwalking Helmets, Chainmembrane armor, craftable chainmail and the Flying Protection enchantment, ported from Origins: Accessibilities.
+- **Nimmerland origins:** our own origins. First up: **Bird of Paradise**.
 
-## Upstream references
+### Accessibilities items
 
-| Project | Reference version | Attribution / source |
+| Item | Recipe | What it does |
 | --- | --- | --- |
-| Origins (Forge) | 1.20.1-1.10.0.9 | Apace; Forge port by EdwinMindcraft, [upstream repository](https://github.com/EdwinMindcraft/origins-architectury) |
-| Origins: Classes (Forge) | 1.2.1 | LimonBlaze; original work by Apace, [upstream repository](https://github.com/LimonBlaze/origins-classes-forge) |
-| Origins: Accessibilities | 0.9991 (Minecraft 1.16.5) | LimonBlaze, [upstream repository](https://github.com/LimonBlaze/origins-accessibilities) |
-| Origins Expanded Foods | 3.1 | Original author and distribution license pending verification |
+| Umbrella | Phantom membranes around a stick | Hold it to keep rain and sun off (Blazeborn, Enderian, Phantom...). Soaks up rain; a Soaked Umbrella dries on its own. Dye it like leather. |
+| Diving Helmet | Copper, glass, dried kelp | Water Breathing underwater. Slowly fills and turns into a Landwalking Helmet. |
+| Landwalking Helmet | Fill a Diving Helmet (or use a full water cauldron) | Lets water-breathers (Merling) breathe on land. Slowly drains back into a Diving Helmet, or empty it into a cauldron. |
+| Chainmembrane armor | Chains and phantom membranes | Chainmail protection with extra toughness. Counts as light armor, so Elytrians can wear it. |
+| Chainmail armor | Chains and iron nuggets | Vanilla chainmail becomes craftable. |
+| Flying Protection | Treasure enchantment for helmets | Less damage from flying into walls. |
 
-These are reference inputs, not claims that their code has already been integrated. See [third-party notices](THIRD_PARTY_NOTICES.md) for attribution and licensing status.
+### Bird of Paradise
+
+Lord of the skies and ancestor of the Avians. Flaps its wings (jump in mid-air, 3 flaps per landing) and glides without an elytra, takes no fall or crash damage, hits 50% harder while gliding, walks a bit faster and is immune to Slowness. Can't swim, and can't fly in water or rain (an umbrella keeps the rain off).
 
 ## Compatibility targets
 
@@ -48,20 +50,24 @@ Preserving vanilla player skins and the server's configured spawn is a design re
 | --- | --- |
 | Repository and documentation | Established |
 | Upstream archive metadata review | Initial review complete |
-| Source and license audit | Pending |
-| NeoForge build foundation | Planned |
-| Origins / Apoli / Calio migration | Planned |
-| Classes integration | Planned |
-| Accessibilities integration | Planned |
-| Expanded Foods and resource migration | Planned |
+| Source and license audit | Done (see notices) |
+| NeoForge build foundation | Done |
+| Origins engine | Provided by bundled NeoOrigins |
+| Classes | Provided by NeoOrigins (classic mode) |
+| Accessibilities | Ported, untested in game |
+| Bird of Paradise | Done, untested in game |
+| More NIMM origins, Blessings, Cobblemon tie-ins | Planned |
+| Expanded Foods | Blocked: license unverified |
 | Client and dedicated server tests | Planned |
-| Unified alpha JAR | Not available |
+| Unified alpha JAR | Built by CI, untested |
 
 ## Development and release policy
 
 The planned distribution is a single JAR with built-in resources and data. A successful build alone will not establish gameplay compatibility. Releases will require testing origin selection, powers, class selection, food restrictions, persistence, multiplayer synchronization and interactions with the Nimmerland modpack.
 
-No installation instructions or build artifacts are available yet. Do not install legacy reference JARs on NeoForge 1.21.1.
+Builds come from GitHub Actions (the `nimmerland-origins` artifact of each run). The JAR already contains NeoOrigins, so do not install NeoOrigins separately. Do not install legacy reference JARs on NeoForge 1.21.1.
+
+To build locally: `gradle build`. Without access to the Modrinth maven, use `gradle build -PbundleNeoOrigins=false` and put NeoOrigins next to the JAR yourself.
 
 ## Contributions
 

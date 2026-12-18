@@ -1,0 +1,6 @@
+{
+  "type": "neoorigins:prevent_action",
+  "action": "swim",
+  "name": "power.nimmerland_origins.bird_of_paradise_wet_wings.name",
+  "description": "power.nimmerland_origins.bird_of_paradise_wet_wings.description"
+}

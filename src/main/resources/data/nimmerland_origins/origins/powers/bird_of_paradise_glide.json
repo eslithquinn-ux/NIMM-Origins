@@ -1,0 +1,8 @@
+{
+  "type": "neoorigins:natural_glide",
+  "render_elytra": "flying",
+  "power_condition": { "type": "neoorigins:or", "conditions": [ { "type": "neoorigins:in_water" }, { "type": "neoorigins:in_rain" } ] },
+  "power_condition_mode": "DENY",
+  "name": "power.nimmerland_origins.bird_of_paradise_glide.name",
+  "description": "power.nimmerland_origins.bird_of_paradise_glide.description"
+}
