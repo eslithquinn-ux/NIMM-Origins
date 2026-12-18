@@ -1,0 +1,8 @@
+{
+  "type": "neoorigins:attribute_modifier",
+  "attribute": "minecraft:generic.movement_speed",
+  "amount": 0.1,
+  "operation": "add_multiplied_base",
+  "name": "power.nimmerland_origins.bird_of_paradise_tailwind.name",
+  "description": "power.nimmerland_origins.bird_of_paradise_tailwind.description"
+}

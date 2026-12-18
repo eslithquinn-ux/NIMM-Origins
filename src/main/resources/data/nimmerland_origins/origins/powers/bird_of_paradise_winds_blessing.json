@@ -1,0 +1,6 @@
+{
+  "type": "neoorigins:effect_immunity",
+  "effects": [ "minecraft:slowness" ],
+  "name": "power.nimmerland_origins.bird_of_paradise_winds_blessing.name",
+  "description": "power.nimmerland_origins.bird_of_paradise_winds_blessing.description"
+}

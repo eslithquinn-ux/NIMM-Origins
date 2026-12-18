@@ -1,0 +1,10 @@
+{
+  "type": "neoorigins:resource",
+  "hidden": true,
+  "min": 0,
+  "max": 3,
+  "start_value": 3,
+  "regen_rate": 3,
+  "regen_interval": 1,
+  "regen_condition": { "type": "neoorigins:on_ground" }
+}

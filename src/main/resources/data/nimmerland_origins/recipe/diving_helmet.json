@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": ["ccc", "cgc", "kkk"],
+  "key": { "c": { "item": "minecraft:copper_ingot" }, "g": { "item": "minecraft:glass" }, "k": { "item": "minecraft:dried_kelp" } },
+  "result": { "id": "nimmerland_origins:diving_helmet", "count": 1 }
+}

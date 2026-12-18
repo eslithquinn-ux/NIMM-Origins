@@ -1,0 +1,19 @@
+{
+  "name": "origins.nimmerland_origins.bird_of_paradise.name",
+  "description": "origins.nimmerland_origins.bird_of_paradise.description",
+  "icon": "minecraft:parrot_spawn_egg",
+  "impact": "medium",
+  "order": 100,
+  "powers": [
+    "nimmerland_origins:bird_of_paradise_wing_feathers",
+    "nimmerland_origins:bird_of_paradise_wing_flap",
+    "nimmerland_origins:bird_of_paradise_glide",
+    "nimmerland_origins:bird_of_paradise_angelic_grace",
+    "nimmerland_origins:bird_of_paradise_aerial_combatant",
+    "nimmerland_origins:bird_of_paradise_tailwind",
+    "nimmerland_origins:bird_of_paradise_winds_blessing",
+    "nimmerland_origins:bird_of_paradise_wet_wings",
+    "nimmerland_origins:bird_of_paradise_soaked_wings"
+  ],
+  "upgrades": []
+}

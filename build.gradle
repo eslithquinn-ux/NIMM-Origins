@@ -1,16 +1,50 @@
 plugins {
     id 'java-library'
-    id 'net.neoforged.moddev' version '2.0.107'
+    id 'net.neoforged.moddev' version '2.0.150'
 }
+
 group = 'dev.nimmerland.origins'
-version = '0.1.0-alpha'
+version = mod_version
+base.archivesName = 'nimmerland-origins'
 java.toolchain.languageVersion = JavaLanguageVersion.of(21)
+
+// NeoOrigins is the Origins engine NIMM Origins builds on. It is bundled inside
+// our JAR with jarJar so players install one file. It comes from the Modrinth
+// maven, which GitHub Actions can reach. Pass -PbundleNeoOrigins=false to build
+// without it (for example offline); the JAR then needs NeoOrigins installed next to it.
+def bundleNeoOrigins = (findProperty('bundleNeoOrigins') ?: 'true').toBoolean()
+
+repositories {
+    mavenCentral()
+    maven {
+        url = 'https://api.modrinth.com/maven'
+        content { includeGroup 'maven.modrinth' }
+    }
+}
+
 neoForge {
-    version = '21.1.265'
+    version = neoforge_version
     mods { nimmerland_origins { sourceSet sourceSets.main } }
     runs {
         client { client() }
         server { server(); programArgument '--nogui' }
     }
 }
-repositories { mavenCentral() }
+
+dependencies {
+    if (bundleNeoOrigins) {
+        implementation "maven.modrinth:neo-origins:${neoorigins_version}"
+        jarJar("maven.modrinth:neo-origins:${neoorigins_version}")
+    }
+}
+
+tasks.withType(JavaCompile).configureEach { options.encoding = 'UTF-8' }
+
+processResources {
+    def props = [mod_version: mod_version, neoforge_version: neoforge_version, neoorigins_min_version: neoorigins_min_version]
+    inputs.properties props
+    filesMatching('META-INF/neoforge.mods.toml') { expand props }
+    from('LICENSE') { into 'META-INF/licenses' rename { 'nimmerland-origins-LICENSE.txt' } }
+    from('THIRD_PARTY_NOTICES.md') { into 'META-INF/licenses' }
+    from('licenses') { into 'META-INF/licenses' }
+}
