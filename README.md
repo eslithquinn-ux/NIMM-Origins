@@ -1,12 +1,17 @@
+<div align="center">
+
 # Nimmerland Origins
 
-> One World. One Community. Endless Stories.
+An independent project by **Esmae** to bring Origins gameplay to Nimmerland SMP in a single NeoForge mod.
 
-An independent, unified Origins port by **Esmae**, developed for Nimmerland SMP.
+`Pre-alpha` · `Minecraft 1.21.1` · `NeoForge 21.1.265` · `Java 21`
 
-![Minecraft](https://img.shields.io/badge/Minecraft-1.21.1-green) ![NeoForge](https://img.shields.io/badge/NeoForge-21.1.265-orange) ![Java](https://img.shields.io/badge/Java-21-blue) ![Status](https://img.shields.io/badge/Status-Pre--alpha-yellow)
+[**Project vision**](#project-vision) · [**Compatibility targets**](#compatibility-targets) · [**Development status**](#development-status) · [**License and credits**](#license-and-credits)
 
-**Development status:** Planning and upstream audit. No playable release is available yet.
+</div>
+
+> [!NOTE]
+> **Planning and upstream review.** No playable release is available yet. The versions below are development targets.
 
 ## Project vision
 
@@ -65,7 +70,7 @@ No installation instructions or build artifacts are available yet. Do not instal
 
 ## Contributions
 
-Use [Issues](https://github.com/eslithquinn-ux/Nimmerland-Origins/issues) for proposals and reproducible bug reports. Contributions should preserve upstream behavior, document intentional changes and respect third-party licenses.
+Use [Issues](https://github.com/eslithquinn-ux/NIMM-Origins/issues) for proposals and reproducible bug reports. Contributions should preserve upstream behavior, document intentional changes and respect third-party licenses.
 
 ## License and credits
 
@@ -74,3 +79,6 @@ Original Nimmerland contributions are intended to be MIT-licensed. Third-party c
 Created by Esmae for Nimmerland SMP. This is an independent community port, not an official release of Origins or its add-ons.
 
 Related project: [Project Nimmermore](https://github.com/eslithquinn-ux/Project-Nimmermore).
+
+
+*One World. One Community. Endless Stories.*
